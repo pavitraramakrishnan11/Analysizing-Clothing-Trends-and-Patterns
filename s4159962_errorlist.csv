@@ -1,0 +1,922 @@
+datasetNo,indexOfdf,Id,ColumnName,Original,Modified,ErrorType,Fixing
+dataset1,780,320,Cost,,,Missing Value,Imputed with mean cost of the same ClothID
+dataset1,2417,1122,Cost,,122.38854748126778,Missing Value,Imputed with mean cost of the same ClothID
+dataset1,3182,1042,Cost,,72.02040880323372,Missing Value,Imputed with mean cost of the same ClothID
+dataset1,3331,927,Cost,,73.48504818963497,Missing Value,Imputed with mean cost of the same ClothID
+dataset1,6023,868,Cost,,72.590203653815,Missing Value,Imputed with mean cost of the same ClothID
+dataset1,6166,996,Cost,,58.77676933207272,Missing Value,Imputed with mean cost of the same ClothID
+dataset1,6385,868,Cost,,72.590203653815,Missing Value,Imputed with mean cost of the same ClothID
+dataset1,780,320,Cost,,77.28466241530582,Missing Value,Replaced with global average of Cost since no corresponding ClothID value present to determine the value
+dataset1,870,872,Age,123,Removed,Outliers,Dropped row (Age > 90)
+dataset1,1197,1077,Age,133,Removed,Outliers,Dropped row (Age > 90)
+dataset1,2079,1028,Age,91,Removed,Outliers,Dropped row (Age > 90)
+dataset1,2905,1060,Age,142,Removed,Outliers,Dropped row (Age > 90)
+dataset1,2974,1028,Age,91,Removed,Outliers,Dropped row (Age > 90)
+dataset1,4985,1025,Age,92,Removed,Outliers,Dropped row (Age > 90)
+dataset1,5076,862,Age,106,Removed,Outliers,Dropped row (Age > 90)
+dataset1,3124,840,Customer_Rating,3.75,3,Violation of Integrity Constraint,Converted rating to positive integer and round off to nearest integer
+dataset1,4025,635,Customer_Rating,2.75,2,Violation of Integrity Constraint,Converted rating to positive integer and round off to nearest integer
+dataset1,4293,1081,Customer_Rating,3.75,3,Violation of Integrity Constraint,Converted rating to positive integer and round off to nearest integer
+dataset1,417,850,Positive_Review_Count,-1,Removed,Violation of Integrity Constraint,Positive Review Count
+dataset1,549,1078,Positive_Review_Count,-1,Removed,Violation of Integrity Constraint,Positive Review Count
+dataset1,1216,886,Positive_Review_Count,-1,Removed,Violation of Integrity Constraint,Positive Review Count
+dataset1,3069,1092,Positive_Review_Count,-1,Removed,Violation of Integrity Constraint,Positive Review Count
+dataset1,3143,862,Positive_Review_Count,-1,Removed,Violation of Integrity Constraint,Positive Review Count
+dataset1,4682,1100,Positive_Review_Count,-1,Removed,Violation of Integrity Constraint,Positive Review Count
+dataset1,5063,1072,Positive_Review_Count,-1,Removed,Violation of Integrity Constraint,Positive Review Count
+dataset1,74,868,Online_Time,30.033891437754164,Removed,Outliers,Review Time over 25 minutes
+dataset1,91,862,Online_Time,53.918803007517575,Removed,Outliers,Review Time over 25 minutes
+dataset1,122,907,Online_Time,26.134706790707284,Removed,Outliers,Review Time over 25 minutes
+dataset1,134,868,Online_Time,54.095665855972356,Removed,Outliers,Review Time over 25 minutes
+dataset1,153,861,Online_Time,50.212102439212764,Removed,Outliers,Review Time over 25 minutes
+dataset1,185,868,Online_Time,26.73984684075163,Removed,Outliers,Review Time over 25 minutes
+dataset1,196,1039,Online_Time,51.744108054007924,Removed,Outliers,Review Time over 25 minutes
+dataset1,209,904,Online_Time,55.402745762946616,Removed,Outliers,Review Time over 25 minutes
+dataset1,249,1094,Online_Time,50.54907987658925,Removed,Outliers,Review Time over 25 minutes
+dataset1,266,1086,Online_Time,26.931259188412056,Removed,Outliers,Review Time over 25 minutes
+dataset1,279,829,Online_Time,25.579148065432406,Removed,Outliers,Review Time over 25 minutes
+dataset1,340,1089,Online_Time,35.227723509292105,Removed,Outliers,Review Time over 25 minutes
+dataset1,366,822,Online_Time,25.537345059120803,Removed,Outliers,Review Time over 25 minutes
+dataset1,408,1110,Online_Time,53.88525845829236,Removed,Outliers,Review Time over 25 minutes
+dataset1,457,1078,Online_Time,28.037006257206727,Removed,Outliers,Review Time over 25 minutes
+dataset1,460,861,Online_Time,28.91040974529186,Removed,Outliers,Review Time over 25 minutes
+dataset1,477,1059,Online_Time,35.67389383754055,Removed,Outliers,Review Time over 25 minutes
+dataset1,488,850,Online_Time,38.707637808815505,Removed,Outliers,Review Time over 25 minutes
+dataset1,508,1075,Online_Time,30.93927192816213,Removed,Outliers,Review Time over 25 minutes
+dataset1,513,1077,Online_Time,49.4798752493909,Removed,Outliers,Review Time over 25 minutes
+dataset1,521,1056,Online_Time,40.05242877129727,Removed,Outliers,Review Time over 25 minutes
+dataset1,536,844,Online_Time,42.33727034660004,Removed,Outliers,Review Time over 25 minutes
+dataset1,538,1116,Online_Time,32.498178149247394,Removed,Outliers,Review Time over 25 minutes
+dataset1,542,1022,Online_Time,25.48054769397854,Removed,Outliers,Review Time over 25 minutes
+dataset1,543,1086,Online_Time,26.229900705076748,Removed,Outliers,Review Time over 25 minutes
+dataset1,578,1080,Online_Time,50.45444786782663,Removed,Outliers,Review Time over 25 minutes
+dataset1,595,862,Online_Time,35.584710676007006,Removed,Outliers,Review Time over 25 minutes
+dataset1,634,865,Online_Time,34.98879485730041,Removed,Outliers,Review Time over 25 minutes
+dataset1,644,1096,Online_Time,28.27505118776845,Removed,Outliers,Review Time over 25 minutes
+dataset1,651,1055,Online_Time,49.353610418423045,Removed,Outliers,Review Time over 25 minutes
+dataset1,684,1035,Online_Time,54.353118661674955,Removed,Outliers,Review Time over 25 minutes
+dataset1,692,1121,Online_Time,28.745846964236144,Removed,Outliers,Review Time over 25 minutes
+dataset1,724,1045,Online_Time,27.048712263320102,Removed,Outliers,Review Time over 25 minutes
+dataset1,744,1075,Online_Time,30.99210114013896,Removed,Outliers,Review Time over 25 minutes
+dataset1,748,825,Online_Time,40.75273133750394,Removed,Outliers,Review Time over 25 minutes
+dataset1,756,1073,Online_Time,25.556144398651924,Removed,Outliers,Review Time over 25 minutes
+dataset1,781,865,Online_Time,25.377834437660123,Removed,Outliers,Review Time over 25 minutes
+dataset1,811,875,Online_Time,30.738590794127212,Removed,Outliers,Review Time over 25 minutes
+dataset1,815,1095,Online_Time,50.76502065055286,Removed,Outliers,Review Time over 25 minutes
+dataset1,836,1087,Online_Time,25.32512349659831,Removed,Outliers,Review Time over 25 minutes
+dataset1,864,644,Online_Time,42.99960581198032,Removed,Outliers,Review Time over 25 minutes
+dataset1,880,873,Online_Time,49.095200535500666,Removed,Outliers,Review Time over 25 minutes
+dataset1,894,861,Online_Time,52.12346021891086,Removed,Outliers,Review Time over 25 minutes
+dataset1,946,884,Online_Time,29.714021515782644,Removed,Outliers,Review Time over 25 minutes
+dataset1,994,514,Online_Time,33.275323789605714,Removed,Outliers,Review Time over 25 minutes
+dataset1,1003,1095,Online_Time,26.73046902909224,Removed,Outliers,Review Time over 25 minutes
+dataset1,1029,840,Online_Time,31.03898265835208,Removed,Outliers,Review Time over 25 minutes
+dataset1,1052,1099,Online_Time,28.815492640294607,Removed,Outliers,Review Time over 25 minutes
+dataset1,1065,1084,Online_Time,53.78478815421036,Removed,Outliers,Review Time over 25 minutes
+dataset1,1069,1086,Online_Time,26.583028168956336,Removed,Outliers,Review Time over 25 minutes
+dataset1,1111,838,Online_Time,32.1247017055128,Removed,Outliers,Review Time over 25 minutes
+dataset1,1128,1129,Online_Time,40.437522002915046,Removed,Outliers,Review Time over 25 minutes
+dataset1,1196,1075,Online_Time,60.145660469405534,Removed,Outliers,Review Time over 25 minutes
+dataset1,1198,862,Online_Time,40.31607456976736,Removed,Outliers,Review Time over 25 minutes
+dataset1,1205,883,Online_Time,30.683552702399503,Removed,Outliers,Review Time over 25 minutes
+dataset1,1212,935,Online_Time,27.80056531591309,Removed,Outliers,Review Time over 25 minutes
+dataset1,1218,1035,Online_Time,49.53777463330306,Removed,Outliers,Review Time over 25 minutes
+dataset1,1290,825,Online_Time,29.328921314578796,Removed,Outliers,Review Time over 25 minutes
+dataset1,1305,257,Online_Time,42.90407181457701,Removed,Outliers,Review Time over 25 minutes
+dataset1,1307,1046,Online_Time,28.281967186090235,Removed,Outliers,Review Time over 25 minutes
+dataset1,1311,883,Online_Time,55.133397924122455,Removed,Outliers,Review Time over 25 minutes
+dataset1,1324,363,Online_Time,57.946032781324405,Removed,Outliers,Review Time over 25 minutes
+dataset1,1334,895,Online_Time,29.46422705830511,Removed,Outliers,Review Time over 25 minutes
+dataset1,1345,1070,Online_Time,28.39662385986269,Removed,Outliers,Review Time over 25 minutes
+dataset1,1368,1085,Online_Time,44.232337767584035,Removed,Outliers,Review Time over 25 minutes
+dataset1,1389,1080,Online_Time,54.079660288750155,Removed,Outliers,Review Time over 25 minutes
+dataset1,1421,1081,Online_Time,53.648021409534394,Removed,Outliers,Review Time over 25 minutes
+dataset1,1423,1086,Online_Time,31.822558361867646,Removed,Outliers,Review Time over 25 minutes
+dataset1,1424,868,Online_Time,35.100875879099114,Removed,Outliers,Review Time over 25 minutes
+dataset1,1452,927,Online_Time,33.615174634998425,Removed,Outliers,Review Time over 25 minutes
+dataset1,1496,1116,Online_Time,43.749018989387245,Removed,Outliers,Review Time over 25 minutes
+dataset1,1505,1081,Online_Time,59.006830120469466,Removed,Outliers,Review Time over 25 minutes
+dataset1,1516,820,Online_Time,49.32029009368971,Removed,Outliers,Review Time over 25 minutes
+dataset1,1625,1095,Online_Time,26.74910698029698,Removed,Outliers,Review Time over 25 minutes
+dataset1,1674,876,Online_Time,52.22917601752882,Removed,Outliers,Review Time over 25 minutes
+dataset1,1697,1078,Online_Time,29.67722854148773,Removed,Outliers,Review Time over 25 minutes
+dataset1,1706,909,Online_Time,28.543457658191553,Removed,Outliers,Review Time over 25 minutes
+dataset1,1725,1075,Online_Time,29.650476243023164,Removed,Outliers,Review Time over 25 minutes
+dataset1,1730,828,Online_Time,26.85229283669847,Removed,Outliers,Review Time over 25 minutes
+dataset1,1741,861,Online_Time,57.436560391085216,Removed,Outliers,Review Time over 25 minutes
+dataset1,1742,946,Online_Time,34.338205328590924,Removed,Outliers,Review Time over 25 minutes
+dataset1,1751,1081,Online_Time,25.544863102581395,Removed,Outliers,Review Time over 25 minutes
+dataset1,1797,855,Online_Time,40.53919698030123,Removed,Outliers,Review Time over 25 minutes
+dataset1,1820,1082,Online_Time,27.264720804370924,Removed,Outliers,Review Time over 25 minutes
+dataset1,1870,877,Online_Time,37.904339789538284,Removed,Outliers,Review Time over 25 minutes
+dataset1,1873,1076,Online_Time,28.412242564540726,Removed,Outliers,Review Time over 25 minutes
+dataset1,1874,1094,Online_Time,27.30437808239078,Removed,Outliers,Review Time over 25 minutes
+dataset1,1918,870,Online_Time,55.96779240323605,Removed,Outliers,Review Time over 25 minutes
+dataset1,1925,867,Online_Time,28.08969098011444,Removed,Outliers,Review Time over 25 minutes
+dataset1,1942,1046,Online_Time,28.508301809805978,Removed,Outliers,Review Time over 25 minutes
+dataset1,1947,1084,Online_Time,38.94750879367236,Removed,Outliers,Review Time over 25 minutes
+dataset1,1960,1082,Online_Time,43.907535735104524,Removed,Outliers,Review Time over 25 minutes
+dataset1,1961,844,Online_Time,31.106575125795604,Removed,Outliers,Review Time over 25 minutes
+dataset1,1972,864,Online_Time,34.84549124743735,Removed,Outliers,Review Time over 25 minutes
+dataset1,1997,872,Online_Time,27.255847897033128,Removed,Outliers,Review Time over 25 minutes
+dataset1,1999,1086,Online_Time,25.296251659159346,Removed,Outliers,Review Time over 25 minutes
+dataset1,2013,1080,Online_Time,25.361787291513338,Removed,Outliers,Review Time over 25 minutes
+dataset1,2022,999,Online_Time,29.064972558588074,Removed,Outliers,Review Time over 25 minutes
+dataset1,2023,254,Online_Time,30.347914299519086,Removed,Outliers,Review Time over 25 minutes
+dataset1,2042,855,Online_Time,27.12411021274762,Removed,Outliers,Review Time over 25 minutes
+dataset1,2060,872,Online_Time,58.96167972802618,Removed,Outliers,Review Time over 25 minutes
+dataset1,2067,1110,Online_Time,46.60232985560069,Removed,Outliers,Review Time over 25 minutes
+dataset1,2099,1094,Online_Time,28.863664181498624,Removed,Outliers,Review Time over 25 minutes
+dataset1,2153,867,Online_Time,54.97451110162038,Removed,Outliers,Review Time over 25 minutes
+dataset1,2154,1037,Online_Time,28.534230338767664,Removed,Outliers,Review Time over 25 minutes
+dataset1,2167,269,Online_Time,37.444270591699684,Removed,Outliers,Review Time over 25 minutes
+dataset1,2185,929,Online_Time,26.89644456341503,Removed,Outliers,Review Time over 25 minutes
+dataset1,2186,865,Online_Time,28.598319996802577,Removed,Outliers,Review Time over 25 minutes
+dataset1,2200,833,Online_Time,48.89579795660101,Removed,Outliers,Review Time over 25 minutes
+dataset1,2205,1086,Online_Time,28.26370256601575,Removed,Outliers,Review Time over 25 minutes
+dataset1,2233,828,Online_Time,48.25689662600128,Removed,Outliers,Review Time over 25 minutes
+dataset1,2258,1121,Online_Time,47.21714501095974,Removed,Outliers,Review Time over 25 minutes
+dataset1,2275,864,Online_Time,38.00916526615934,Removed,Outliers,Review Time over 25 minutes
+dataset1,2304,1153,Online_Time,27.774456020682845,Removed,Outliers,Review Time over 25 minutes
+dataset1,2317,868,Online_Time,27.320742341908197,Removed,Outliers,Review Time over 25 minutes
+dataset1,2343,867,Online_Time,27.296128091076497,Removed,Outliers,Review Time over 25 minutes
+dataset1,2347,834,Online_Time,29.475635239990755,Removed,Outliers,Review Time over 25 minutes
+dataset1,2367,861,Online_Time,31.172630504098354,Removed,Outliers,Review Time over 25 minutes
+dataset1,2369,1035,Online_Time,29.456683764022824,Removed,Outliers,Review Time over 25 minutes
+dataset1,2396,862,Online_Time,60.35244096940647,Removed,Outliers,Review Time over 25 minutes
+dataset1,2418,830,Online_Time,27.256395350258874,Removed,Outliers,Review Time over 25 minutes
+dataset1,2435,1072,Online_Time,49.38583450299275,Removed,Outliers,Review Time over 25 minutes
+dataset1,2480,1058,Online_Time,39.66049488813836,Removed,Outliers,Review Time over 25 minutes
+dataset1,2529,829,Online_Time,48.207631110608204,Removed,Outliers,Review Time over 25 minutes
+dataset1,2572,1095,Online_Time,28.42245788329177,Removed,Outliers,Review Time over 25 minutes
+dataset1,2599,1075,Online_Time,26.902195223042693,Removed,Outliers,Review Time over 25 minutes
+dataset1,2691,862,Online_Time,52.75672082086167,Removed,Outliers,Review Time over 25 minutes
+dataset1,2705,1089,Online_Time,25.371587378251206,Removed,Outliers,Review Time over 25 minutes
+dataset1,2734,886,Online_Time,28.079510957816602,Removed,Outliers,Review Time over 25 minutes
+dataset1,2739,831,Online_Time,31.165416468347512,Removed,Outliers,Review Time over 25 minutes
+dataset1,2784,945,Online_Time,41.32854797243546,Removed,Outliers,Review Time over 25 minutes
+dataset1,2791,862,Online_Time,59.60540470213146,Removed,Outliers,Review Time over 25 minutes
+dataset1,2823,984,Online_Time,30.287961719082475,Removed,Outliers,Review Time over 25 minutes
+dataset1,2894,945,Online_Time,39.525882346267146,Removed,Outliers,Review Time over 25 minutes
+dataset1,2937,829,Online_Time,52.33599685901392,Removed,Outliers,Review Time over 25 minutes
+dataset1,2938,829,Online_Time,43.71669686168738,Removed,Outliers,Review Time over 25 minutes
+dataset1,2964,1022,Online_Time,42.39508020786707,Removed,Outliers,Review Time over 25 minutes
+dataset1,2971,820,Online_Time,46.448693543218575,Removed,Outliers,Review Time over 25 minutes
+dataset1,3001,1066,Online_Time,49.696764984272086,Removed,Outliers,Review Time over 25 minutes
+dataset1,3050,1020,Online_Time,28.60774036728584,Removed,Outliers,Review Time over 25 minutes
+dataset1,3064,850,Online_Time,29.96722886929575,Removed,Outliers,Review Time over 25 minutes
+dataset1,3082,815,Online_Time,57.627534743265,Removed,Outliers,Review Time over 25 minutes
+dataset1,3085,895,Online_Time,30.796292238732782,Removed,Outliers,Review Time over 25 minutes
+dataset1,3089,1078,Online_Time,45.316036287808544,Removed,Outliers,Review Time over 25 minutes
+dataset1,3174,829,Online_Time,25.93861188331569,Removed,Outliers,Review Time over 25 minutes
+dataset1,3217,1087,Online_Time,36.714936738967,Removed,Outliers,Review Time over 25 minutes
+dataset1,3220,706,Online_Time,46.340832793317745,Removed,Outliers,Review Time over 25 minutes
+dataset1,3247,868,Online_Time,28.70380279558142,Removed,Outliers,Review Time over 25 minutes
+dataset1,3286,865,Online_Time,29.52612038422548,Removed,Outliers,Review Time over 25 minutes
+dataset1,3290,1098,Online_Time,30.190317141261925,Removed,Outliers,Review Time over 25 minutes
+dataset1,3348,862,Online_Time,25.44269854674839,Removed,Outliers,Review Time over 25 minutes
+dataset1,3358,907,Online_Time,30.84953689742064,Removed,Outliers,Review Time over 25 minutes
+dataset1,3524,863,Online_Time,31.825276588543147,Removed,Outliers,Review Time over 25 minutes
+dataset1,3533,1088,Online_Time,35.3387745963107,Removed,Outliers,Review Time over 25 minutes
+dataset1,3538,920,Online_Time,29.334397007316674,Removed,Outliers,Review Time over 25 minutes
+dataset1,3556,820,Online_Time,29.317314338756297,Removed,Outliers,Review Time over 25 minutes
+dataset1,3574,945,Online_Time,26.864897137364203,Removed,Outliers,Review Time over 25 minutes
+dataset1,3612,884,Online_Time,28.75205447373501,Removed,Outliers,Review Time over 25 minutes
+dataset1,3614,1077,Online_Time,25.870790528007635,Removed,Outliers,Review Time over 25 minutes
+dataset1,3615,1006,Online_Time,27.830244076086913,Removed,Outliers,Review Time over 25 minutes
+dataset1,3636,867,Online_Time,30.21763976323071,Removed,Outliers,Review Time over 25 minutes
+dataset1,3649,818,Online_Time,41.49261908793019,Removed,Outliers,Review Time over 25 minutes
+dataset1,3681,1087,Online_Time,27.32362442758962,Removed,Outliers,Review Time over 25 minutes
+dataset1,3720,862,Online_Time,30.17868629688661,Removed,Outliers,Review Time over 25 minutes
+dataset1,3752,1025,Online_Time,42.94386065386186,Removed,Outliers,Review Time over 25 minutes
+dataset1,3768,857,Online_Time,26.28696478245243,Removed,Outliers,Review Time over 25 minutes
+dataset1,3799,836,Online_Time,31.596173004968964,Removed,Outliers,Review Time over 25 minutes
+dataset1,3830,927,Online_Time,56.92030147893761,Removed,Outliers,Review Time over 25 minutes
+dataset1,3844,941,Online_Time,51.658087846415995,Removed,Outliers,Review Time over 25 minutes
+dataset1,3857,883,Online_Time,25.555922332082513,Removed,Outliers,Review Time over 25 minutes
+dataset1,3892,862,Online_Time,37.94555970912282,Removed,Outliers,Review Time over 25 minutes
+dataset1,3903,984,Online_Time,45.07453391616816,Removed,Outliers,Review Time over 25 minutes
+dataset1,3920,959,Online_Time,28.685697929636998,Removed,Outliers,Review Time over 25 minutes
+dataset1,3940,1087,Online_Time,28.38648369223286,Removed,Outliers,Review Time over 25 minutes
+dataset1,3953,1016,Online_Time,58.568403453771545,Removed,Outliers,Review Time over 25 minutes
+dataset1,3985,1077,Online_Time,44.427096253718624,Removed,Outliers,Review Time over 25 minutes
+dataset1,3990,1083,Online_Time,51.17269092321955,Removed,Outliers,Review Time over 25 minutes
+dataset1,4013,983,Online_Time,27.23031133648948,Removed,Outliers,Review Time over 25 minutes
+dataset1,4030,1110,Online_Time,29.69898714913697,Removed,Outliers,Review Time over 25 minutes
+dataset1,4040,1083,Online_Time,55.393702975067605,Removed,Outliers,Review Time over 25 minutes
+dataset1,4043,1176,Online_Time,49.934333755711094,Removed,Outliers,Review Time over 25 minutes
+dataset1,4065,907,Online_Time,29.29600555658439,Removed,Outliers,Review Time over 25 minutes
+dataset1,4070,829,Online_Time,28.52103552938737,Removed,Outliers,Review Time over 25 minutes
+dataset1,4099,867,Online_Time,29.28408780884605,Removed,Outliers,Review Time over 25 minutes
+dataset1,4113,1111,Online_Time,30.097826700263166,Removed,Outliers,Review Time over 25 minutes
+dataset1,4171,1133,Online_Time,30.858598746981954,Removed,Outliers,Review Time over 25 minutes
+dataset1,4172,877,Online_Time,28.238596996273923,Removed,Outliers,Review Time over 25 minutes
+dataset1,4218,940,Online_Time,25.566316704187532,Removed,Outliers,Review Time over 25 minutes
+dataset1,4253,1068,Online_Time,30.97472057015582,Removed,Outliers,Review Time over 25 minutes
+dataset1,4255,867,Online_Time,59.8006468922084,Removed,Outliers,Review Time over 25 minutes
+dataset1,4289,895,Online_Time,30.191498978079395,Removed,Outliers,Review Time over 25 minutes
+dataset1,4313,860,Online_Time,30.168495805919953,Removed,Outliers,Review Time over 25 minutes
+dataset1,4341,835,Online_Time,48.25178332267562,Removed,Outliers,Review Time over 25 minutes
+dataset1,4443,823,Online_Time,30.727869737494675,Removed,Outliers,Review Time over 25 minutes
+dataset1,4449,831,Online_Time,37.628832585181826,Removed,Outliers,Review Time over 25 minutes
+dataset1,4471,1074,Online_Time,28.556396152746785,Removed,Outliers,Review Time over 25 minutes
+dataset1,4582,1053,Online_Time,48.84909203438223,Removed,Outliers,Review Time over 25 minutes
+dataset1,4603,1088,Online_Time,28.803731012866926,Removed,Outliers,Review Time over 25 minutes
+dataset1,4628,669,Online_Time,36.78916675400733,Removed,Outliers,Review Time over 25 minutes
+dataset1,4632,1066,Online_Time,26.205757514486738,Removed,Outliers,Review Time over 25 minutes
+dataset1,4633,970,Online_Time,25.84282711825766,Removed,Outliers,Review Time over 25 minutes
+dataset1,4643,820,Online_Time,25.26333294378481,Removed,Outliers,Review Time over 25 minutes
+dataset1,4656,850,Online_Time,56.00652802207242,Removed,Outliers,Review Time over 25 minutes
+dataset1,4670,912,Online_Time,25.55403227202516,Removed,Outliers,Review Time over 25 minutes
+dataset1,4673,878,Online_Time,30.26006049998996,Removed,Outliers,Review Time over 25 minutes
+dataset1,4676,1142,Online_Time,40.63643322861793,Removed,Outliers,Review Time over 25 minutes
+dataset1,4699,1087,Online_Time,25.83071169433245,Removed,Outliers,Review Time over 25 minutes
+dataset1,4707,1131,Online_Time,58.864503212099955,Removed,Outliers,Review Time over 25 minutes
+dataset1,4726,862,Online_Time,58.84774453683399,Removed,Outliers,Review Time over 25 minutes
+dataset1,4734,844,Online_Time,25.141618646802424,Removed,Outliers,Review Time over 25 minutes
+dataset1,4736,1075,Online_Time,28.017657992466336,Removed,Outliers,Review Time over 25 minutes
+dataset1,4761,90,Online_Time,54.23668579813077,Removed,Outliers,Review Time over 25 minutes
+dataset1,4763,863,Online_Time,54.84327023939082,Removed,Outliers,Review Time over 25 minutes
+dataset1,4781,937,Online_Time,30.129111020486523,Removed,Outliers,Review Time over 25 minutes
+dataset1,4792,860,Online_Time,29.84867645710729,Removed,Outliers,Review Time over 25 minutes
+dataset1,4806,866,Online_Time,25.27810582337273,Removed,Outliers,Review Time over 25 minutes
+dataset1,4825,91,Online_Time,34.1835985702471,Removed,Outliers,Review Time over 25 minutes
+dataset1,4855,282,Online_Time,27.284311345755306,Removed,Outliers,Review Time over 25 minutes
+dataset1,4891,870,Online_Time,28.309173819675678,Removed,Outliers,Review Time over 25 minutes
+dataset1,4931,986,Online_Time,54.557625669435396,Removed,Outliers,Review Time over 25 minutes
+dataset1,4999,1083,Online_Time,29.95588102726274,Removed,Outliers,Review Time over 25 minutes
+dataset1,5020,822,Online_Time,26.491162875853284,Removed,Outliers,Review Time over 25 minutes
+dataset1,5029,1053,Online_Time,25.693180239545587,Removed,Outliers,Review Time over 25 minutes
+dataset1,5051,1095,Online_Time,58.79612078428082,Removed,Outliers,Review Time over 25 minutes
+dataset1,5133,835,Online_Time,58.259734268637935,Removed,Outliers,Review Time over 25 minutes
+dataset1,5148,872,Online_Time,49.83686283402116,Removed,Outliers,Review Time over 25 minutes
+dataset1,5186,1082,Online_Time,26.10047068570971,Removed,Outliers,Review Time over 25 minutes
+dataset1,5191,862,Online_Time,25.933425745176606,Removed,Outliers,Review Time over 25 minutes
+dataset1,5224,1094,Online_Time,27.22642851806741,Removed,Outliers,Review Time over 25 minutes
+dataset1,5250,1082,Online_Time,29.71999550995839,Removed,Outliers,Review Time over 25 minutes
+dataset1,5285,1083,Online_Time,45.31963383806825,Removed,Outliers,Review Time over 25 minutes
+dataset1,5320,1053,Online_Time,38.063194829861686,Removed,Outliers,Review Time over 25 minutes
+dataset1,5326,831,Online_Time,26.89638730428017,Removed,Outliers,Review Time over 25 minutes
+dataset1,5357,864,Online_Time,38.81688000320312,Removed,Outliers,Review Time over 25 minutes
+dataset1,5406,1094,Online_Time,30.039376795936537,Removed,Outliers,Review Time over 25 minutes
+dataset1,5411,1087,Online_Time,37.18137968141816,Removed,Outliers,Review Time over 25 minutes
+dataset1,5454,1092,Online_Time,51.1100935173765,Removed,Outliers,Review Time over 25 minutes
+dataset1,5457,1094,Online_Time,56.587376356567994,Removed,Outliers,Review Time over 25 minutes
+dataset1,5491,875,Online_Time,35.08601895521898,Removed,Outliers,Review Time over 25 minutes
+dataset1,5507,1070,Online_Time,27.805378682386614,Removed,Outliers,Review Time over 25 minutes
+dataset1,5519,1046,Online_Time,27.670410447768212,Removed,Outliers,Review Time over 25 minutes
+dataset1,5550,8,Online_Time,47.74776961023324,Removed,Outliers,Review Time over 25 minutes
+dataset1,5567,829,Online_Time,44.818102007908315,Removed,Outliers,Review Time over 25 minutes
+dataset1,5577,1080,Online_Time,27.227866557607893,Removed,Outliers,Review Time over 25 minutes
+dataset1,5583,1052,Online_Time,30.188933450832486,Removed,Outliers,Review Time over 25 minutes
+dataset1,5605,945,Online_Time,50.72557036571412,Removed,Outliers,Review Time over 25 minutes
+dataset1,5606,1083,Online_Time,30.61231158625239,Removed,Outliers,Review Time over 25 minutes
+dataset1,5610,1075,Online_Time,37.69052895974108,Removed,Outliers,Review Time over 25 minutes
+dataset1,5630,1038,Online_Time,37.50638553594675,Removed,Outliers,Review Time over 25 minutes
+dataset1,5637,1087,Online_Time,26.809332775383506,Removed,Outliers,Review Time over 25 minutes
+dataset1,5646,1081,Online_Time,28.310865031161352,Removed,Outliers,Review Time over 25 minutes
+dataset1,5649,1081,Online_Time,59.5388389403557,Removed,Outliers,Review Time over 25 minutes
+dataset1,5691,371,Online_Time,35.68653747654261,Removed,Outliers,Review Time over 25 minutes
+dataset1,5696,1092,Online_Time,29.45854050635221,Removed,Outliers,Review Time over 25 minutes
+dataset1,5782,1078,Online_Time,39.63398119766663,Removed,Outliers,Review Time over 25 minutes
+dataset1,5807,1094,Online_Time,29.23214357597343,Removed,Outliers,Review Time over 25 minutes
+dataset1,5834,965,Online_Time,36.53107441133672,Removed,Outliers,Review Time over 25 minutes
+dataset1,5862,1078,Online_Time,60.26905636294767,Removed,Outliers,Review Time over 25 minutes
+dataset1,5887,862,Online_Time,54.9361248780889,Removed,Outliers,Review Time over 25 minutes
+dataset1,5957,1075,Online_Time,59.899458627327725,Removed,Outliers,Review Time over 25 minutes
+dataset1,5967,860,Online_Time,32.35410369673029,Removed,Outliers,Review Time over 25 minutes
+dataset1,5994,975,Online_Time,27.21842006315691,Removed,Outliers,Review Time over 25 minutes
+dataset1,6000,868,Online_Time,52.17083628883561,Removed,Outliers,Review Time over 25 minutes
+dataset1,6012,18,Online_Time,50.723971571645365,Removed,Outliers,Review Time over 25 minutes
+dataset1,6031,912,Online_Time,28.184013813455753,Removed,Outliers,Review Time over 25 minutes
+dataset1,6057,900,Online_Time,26.7913593378765,Removed,Outliers,Review Time over 25 minutes
+dataset1,6064,1081,Online_Time,56.430229124769575,Removed,Outliers,Review Time over 25 minutes
+dataset1,6081,1081,Online_Time,30.525317045884535,Removed,Outliers,Review Time over 25 minutes
+dataset1,6108,1078,Online_Time,50.4075159080396,Removed,Outliers,Review Time over 25 minutes
+dataset1,6186,877,Online_Time,32.260404064004305,Removed,Outliers,Review Time over 25 minutes
+dataset1,6214,936,Online_Time,41.72228732382351,Removed,Outliers,Review Time over 25 minutes
+dataset1,6215,1075,Online_Time,33.279909399452904,Removed,Outliers,Review Time over 25 minutes
+dataset1,6217,495,Online_Time,59.6018234411205,Removed,Outliers,Review Time over 25 minutes
+dataset1,6227,844,Online_Time,41.43707549155349,Removed,Outliers,Review Time over 25 minutes
+dataset1,6304,1077,Online_Time,30.746020099151,Removed,Outliers,Review Time over 25 minutes
+dataset1,6395,1046,Online_Time,58.726243929064225,Removed,Outliers,Review Time over 25 minutes
+dataset1,6404,862,Online_Time,44.882212831625345,Removed,Outliers,Review Time over 25 minutes
+dataset1,6418,1117,Online_Time,26.837149115546012,Removed,Outliers,Review Time over 25 minutes
+dataset1,6426,1089,Online_Time,28.0572714922891,Removed,Outliers,Review Time over 25 minutes
+dataset1,34,728,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,36,181,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,42,782,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,87,172,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,135,520,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,166,1154,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,174,172,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,177,251,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,180,154,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,186,501,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,199,411,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,224,229,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,270,215,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,293,811,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,307,782,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,331,113,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,342,739,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,382,794,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,420,148,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,479,486,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,485,166,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,517,719,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,545,169,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,569,1173,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,577,257,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,579,300,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,585,404,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,610,775,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,623,545,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,625,418,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,639,407,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,642,753,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,665,154,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,685,520,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,690,1167,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,698,259,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,699,1167,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,702,426,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,703,300,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,731,240,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,743,706,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,751,424,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,760,416,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,765,78,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,768,482,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,780,320,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,812,410,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,844,123,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,868,148,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,906,90,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,910,169,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,911,169,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,921,482,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,942,200,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,991,255,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,999,397,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1015,248,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1028,752,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1031,516,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1034,616,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1036,520,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1105,482,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1147,534,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1164,558,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1175,240,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1200,644,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1214,66,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1220,741,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1237,183,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1249,1044,Section,Geenral,General,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1322,704,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1327,1203,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1346,155,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1353,201,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1400,166,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1410,750,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1411,8,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1447,788,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1460,76,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1471,290,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1479,638,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1498,1169,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1537,396,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1543,296,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1559,295,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1574,233,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1582,1049,Section,eGneral,General,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1623,531,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1658,380,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1685,137,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1689,95,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1745,381,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1767,241,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1770,211,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1772,598,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1790,215,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1800,162,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1814,402,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1831,452,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1833,384,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1834,766,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1845,745,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1849,406,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1851,777,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1855,1203,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1872,169,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1876,499,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1893,336,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1903,663,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1916,745,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1953,300,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1956,427,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,1959,108,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2005,154,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2032,225,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2087,287,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2088,303,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2092,504,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2095,193,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2150,121,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2152,240,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2189,617,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2192,106,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2197,813,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2213,520,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2215,353,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2220,381,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2240,774,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2253,740,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2255,257,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2256,251,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2300,385,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2308,411,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2324,784,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2334,346,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2358,715,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2380,268,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2393,706,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2409,129,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2486,301,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2502,301,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2519,513,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2532,139,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2533,505,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2547,536,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2585,154,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2647,380,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2680,172,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2704,461,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2707,408,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2727,47,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2729,710,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2757,751,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2777,520,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2781,595,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2786,584,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2834,455,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2836,726,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2838,123,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2839,59,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2854,463,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2861,764,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2885,741,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2915,392,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,2979,663,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3003,777,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3004,260,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3011,531,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3025,803,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3034,272,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3039,1158,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3058,583,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3061,292,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3068,801,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3080,175,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3099,395,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3106,176,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3115,366,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3138,264,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3146,215,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3169,779,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3179,645,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3180,245,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3189,252,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3204,672,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3223,252,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3243,176,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3251,142,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3252,401,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3267,300,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3294,1078,Section,Genreal Petite,General Petite,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3332,307,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3356,402,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3363,663,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3367,444,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3370,467,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3375,109,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3390,465,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3407,49,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3419,708,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3422,663,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3448,124,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3479,769,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3487,142,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3503,780,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3507,144,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3536,42,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3580,115,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3590,169,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3643,694,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3645,600,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3701,380,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3709,382,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3722,745,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3747,463,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3751,1203,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3762,380,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3771,240,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3787,389,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3818,377,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3819,116,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3829,278,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3839,520,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3860,662,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3863,225,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3864,662,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3878,345,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3902,724,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3919,804,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3935,757,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3954,226,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3971,1161,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3984,520,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,3998,377,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4014,411,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4036,760,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4050,413,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4058,361,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4074,642,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4077,736,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4085,719,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4086,777,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4100,37,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4101,278,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4120,35,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4123,360,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4138,508,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4144,443,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4152,375,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4189,376,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4194,193,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4214,24,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4231,656,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4246,508,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4247,535,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4273,24,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4274,179,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4291,166,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4358,154,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4361,380,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4369,287,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4374,150,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4389,308,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4391,290,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4407,387,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4419,1166,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4512,68,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4538,331,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4561,1,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4562,652,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4567,395,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4583,514,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4588,380,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4589,183,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4596,504,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4626,861,Section,Genearl,General,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4639,149,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4645,770,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4657,354,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4674,512,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4711,260,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4719,397,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4730,1,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4752,258,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4769,170,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4778,145,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4808,243,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4814,225,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4862,41,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4889,780,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4900,509,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4901,655,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4907,403,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4912,313,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4925,713,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4948,683,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4965,1167,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4966,238,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,4969,318,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5016,719,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5017,300,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5052,129,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5054,129,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5070,169,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5072,758,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5093,739,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5103,173,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5111,88,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5113,193,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5141,580,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5159,243,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5194,124,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5202,225,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5255,520,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5278,239,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5281,778,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5292,1154,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5305,719,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5307,165,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5341,68,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5367,110,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5369,138,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5430,583,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5432,515,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5437,90,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5480,116,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5484,129,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5489,650,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5546,60,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5563,169,Section,Initmatse,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5566,677,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5574,157,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5588,557,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5599,777,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5622,1160,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5631,176,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5636,169,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5638,311,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5674,227,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5679,520,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5684,242,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5687,196,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5699,123,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5736,90,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5743,126,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5749,375,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5755,1155,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5805,774,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5809,169,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5811,254,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5817,659,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5818,293,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5829,286,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5831,377,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5877,445,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5878,509,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5909,278,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5912,186,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5915,27,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5921,725,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5922,375,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5928,370,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5930,422,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5936,663,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5946,251,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5948,780,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5962,129,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5963,583,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5966,1174,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,5978,125,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6010,713,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6016,158,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6038,121,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6047,250,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6050,687,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6052,107,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6063,714,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6099,598,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6111,406,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6125,329,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6135,687,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6149,425,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6158,155,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6163,336,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6176,123,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6180,240,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6206,737,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6223,247,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6285,8,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6287,293,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6312,763,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6341,389,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6360,155,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6382,260,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6406,157,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6424,774,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6447,535,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6454,1162,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,6456,116,Section,Initmates,Intimates,Typos and Spelling Mistakes,Corrected misspelling
+dataset1,646,909,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,660,1025,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,661,898,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,723,1047,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,1070,1030,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,1245,829,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,1559,295,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,1684,1077,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,2062,836,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,2227,878,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,2440,1110,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,2588,1146,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,2609,927,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,2668,1020,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,3251,142,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,3525,1008,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,3885,1077,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,4619,867,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,4816,1078,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,5152,1074,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,5272,854,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,5811,254,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,6229,1079,Recommended_IND,1,Removed,Irregularities,Poor Customer Rating indicates the customer does not Recommend the product
+dataset1,ALL,ALL,Review_Title,ALL,Removed Punctuations and changed the text to lowercase,Irregularities,Standardising the data using Regex to detect text and remove punctuations
+dataset1,135,520,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,623,545,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,1036,520,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,1327,1203,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,1400,166,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,2532,139,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,2777,520,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,3180,245,Department,Intimate,Dresses,Irregularities,Categorised layering part to dresses correctly using the Review Title
+dataset1,3839,520,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,4291,166,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,4512,68,Department,Intimate,Dresses,Irregularities,Categorised layering part to dresses correctly using the Review Title
+dataset1,4561,1,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,5255,520,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,5679,520,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,5978,125,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,6038,121,Department,Intimate,Tops,Irregularities,Categorised layering part to tops correctly using the Review Title
+dataset1,5341,68,Department,Intimate,Dresses,Irregularities,Layering changed to Dresses using other entries of the same ClothID
+dataset1,485,166,Department,Intimate,Tops,Irregularities,Layering changed to Tops using other entries of the same ClothID
+dataset1,685,520,Department,Intimate,Tops,Irregularities,Layering changed to Tops using other entries of the same ClothID
+dataset1,1855,1203,Department,Intimate,Tops,Irregularities,Layering changed to Tops using other entries of the same ClothID
+dataset1,2150,121,Department,Intimate,Tops,Irregularities,Layering changed to Tops using other entries of the same ClothID
+dataset1,2213,520,Department,Intimate,Tops,Irregularities,Layering changed to Tops using other entries of the same ClothID
+dataset1,3751,1203,Department,Intimate,Tops,Irregularities,Layering changed to Tops using other entries of the same ClothID
+dataset1,3984,520,Department,Intimate,Tops,Irregularities,Layering changed to Tops using other entries of the same ClothID
+dataset1,4730,1,Department,Intimate,Tops,Irregularities,Layering changed to Tops using other entries of the same ClothID
+dataset1,1164,558,Department,Intimate,Removed,Invalid Value,Missclassified rows Layering won't come under 'Intimates' Department
+dataset1,1543,296,Department,Intimate,Removed,Invalid Value,Missclassified rows Layering won't come under 'Intimates' Department
+dataset1,1876,499,Department,Intimate,Removed,Invalid Value,Missclassified rows Layering won't come under 'Intimates' Department
+dataset1,2854,463,Department,Intimate,Removed,Invalid Value,Missclassified rows Layering won't come under 'Intimates' Department
+dataset1,3375,109,Department,Intimate,Removed,Invalid Value,Missclassified rows Layering won't come under 'Intimates' Department
+dataset1,3747,463,Department,Intimate,Removed,Invalid Value,Missclassified rows Layering won't come under 'Intimates' Department
+dataset1,5588,557,Department,Intimate,Removed,Invalid Value,Missclassified rows Layering won't come under 'Intimates' Department
+dataset1,5622,1160,Department,Intimate,Removed,Invalid Value,Missclassified rows Layering won't come under 'Intimates' Department
+dataset1,5674,227,Department,Intimate,Removed,Invalid Value,Missclassified rows Layering won't come under 'Intimates' Department
+dataset2,13459,835,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13461,828,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13462,1094,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13463,829,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13464,939,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13465,1078,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13466,877,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13467,1078,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13469,875,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13472,1025,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13473,1062,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13477,847,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13478,1056,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13479,862,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13481,1107,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13482,1078,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13483,834,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13484,1078,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13485,860,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13486,1081,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13487,1147,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13488,1095,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13489,862,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13490,1044,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13491,1078,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13492,1074,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13493,872,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13494,1087,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13495,829,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13496,1110,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13497,1110,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13499,839,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13500,875,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13501,820,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13503,861,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13506,1117,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13507,829,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13508,860,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13509,936,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13510,815,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13513,1091,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13514,1078,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13515,1081,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13516,1110,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13517,1094,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13519,1051,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13520,835,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13521,872,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13522,1081,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13524,873,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13525,861,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13526,903,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13528,895,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13529,1092,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13530,867,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13531,1033,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13533,1060,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13534,936,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13535,1094,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13536,167,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13537,1110,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13538,831,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13539,909,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13540,936,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13541,332,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13542,818,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13543,862,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13544,604,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13545,871,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13546,857,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13547,863,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13550,877,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13551,831,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13552,940,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13553,862,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13555,868,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13556,826,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13557,1035,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13559,1035,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13560,916,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13561,936,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13562,1056,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13563,1094,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13565,860,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13566,835,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13567,834,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13569,900,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13570,873,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13572,1081,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13573,1110,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13575,1078,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13576,194,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13577,1110,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13578,1081,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13579,966,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13580,1054,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13581,1059,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13582,872,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13583,1077,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13584,1110,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13585,965,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13586,1094,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13587,877,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13588,916,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13589,817,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13590,1076,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13591,960,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13592,1094,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13593,1070,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13594,1070,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13596,1094,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13597,833,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13599,1051,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13600,907,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13601,936,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13602,872,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13606,1038,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13607,1056,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13608,1051,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13609,1081,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13610,836,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13611,530,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13612,864,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13613,984,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13614,1117,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13615,1078,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13616,829,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13620,1022,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13621,985,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13622,1081,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13623,1104,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13624,916,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13625,872,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13626,1008,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13627,834,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13628,1034,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13629,829,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13630,820,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13631,882,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13633,863,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13634,867,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13635,1081,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13636,1078,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13637,1030,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13640,830,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13641,1094,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13642,1072,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13644,1110,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13646,951,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13648,984,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13649,868,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13652,903,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13653,1037,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13657,833,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13658,945,ALL,ALL,ALL,Duplicates,Removed by finding the duplicates in both datasets
+dataset2,13564,172,Clothing ID and Review_Time,ALL,ALL,Duplicates,Removed by grouping the data using clothing id and review time
+dataset2,13504,181,Clothing ID and Review_Time,ALL,ALL,Duplicates,Removed by grouping the data using clothing id and review time
+dataset2,13618,520,Clothing ID and Review_Time,ALL,ALL,Duplicates,Removed by grouping the data using clothing id and review time
+dataset2,13502,728,Clothing ID and Review_Time,ALL,ALL,Duplicates,Removed by grouping the data using clothing id and review time
+dataset2,13511,782,Clothing ID and Review_Time,ALL,ALL,Duplicates,Removed by grouping the data using clothing id and review time
